@@ -3,6 +3,8 @@
   * Downloading Node.js is dependent on your device and how you will run it (check it out [here](https://nodejs.org/en/download)).  
     * This guide will focus on local Linux installation via an `.xyz` binary file that was then relocated to another file and opened through running `tar -xJf [INSERT BINARY FILE]`.  
   * Specific troubleshooting should be done through communicating with Modelworks team members or searching the internet.
+
+### TEST ACTIVITY - Make Your Own Next.JS App
 * Run the following in your terminal:
 ```
 npx create-next-app@latest
@@ -22,7 +24,6 @@ Would you like to use Turbopack for `next dev`?  No / Yes
 Would you like to customize the import alias (`@/*` by default)? No / Yes
 What import alias would you like configured? @/*
 ```
-
 * After this, you can move into your app directory (in order to access to `package.json` file):
 ```
 cd [INSERT NAME]
