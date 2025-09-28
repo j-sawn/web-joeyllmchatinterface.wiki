@@ -1,23 +1,32 @@
 # JoeyLLM Chat Interface Guide
 This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 
-## Purpose
-This will document any findings that are specifically related to the components of the original repository.
-
-**`WHY?`**
-```
-This is because the tools used by the Next.JS applications made by the JoeyLLM community can differ from repo to repo (as a result of taking different steps during the set-up process, [see here for more information]()).
-
-Most applications use Javascript (ex. the Civil Aviation demo uses Javascript, the Modelworks repository has documentation based mainly on Javascript).  However, some, including this repository, uses Typescript instead.
-
-This, along with more specific tools such as Tailwind CSS, can cause confusion between community members and potential clients, especially those who are familiar with different types of Next.JS applications.
-```
+---
 
 ## Contents
 
 **`BASICS`**
 
+* [Next.JS Installation and Set-Up](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Installation-and-Set%E2%80%90Up)
+* [Running This Repository]()
+* [Making Pages](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Making-Pages)
+
 **`SPECIFIC TOOLS`**
+
+* [Tailwind CSS Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/Tailwind-CSS)
+
+---
+
+## Purpose
+This will document any findings that are specifically related to the components of the original repository.
+
+**`WHY?`**
+
+This is because the tools used by the Next.JS applications made by the JoeyLLM community can differ from repo to repo (as a result of taking different steps during the set-up process, [see here for more information](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Installation-and-Set%E2%80%90Up#:~:text=What%20is%20your,you%20like%20configured%3F%20%40/*)).
+
+Most applications use Javascript (ex. the Civil Aviation demo uses Javascript, the Modelworks repository has documentation based mainly on Javascript).  However, some, including this repository, uses Typescript instead.
+
+This, along with more specific tools such as Tailwind CSS, can cause confusion between community members and potential clients, especially those who are familiar with different types of Next.JS applications.
 
 ## Who can Contribute?
 Any community member is free to contribute.  **Please do!**
