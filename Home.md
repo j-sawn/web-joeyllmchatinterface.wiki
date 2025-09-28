@@ -28,5 +28,5 @@ Most applications use Javascript (ex. the Civil Aviation demo uses Javascript, t
 
 This, along with more specific tools such as Tailwind CSS, can cause confusion between community members and potential clients, especially those who are familiar with different types of Next.JS applications.
 
-## Who can Contribute?
-Any community member is free to contribute.  **Please do!**
+## Who Can Contribute?
+Any community member is free to contribute.  That being said, **please do!**
