@@ -1,4 +1,4 @@
-## Installation and Set-Up
+## Installation
 * **Ensure you have all necessary components in the right folder**
   * Downloading Node.js is dependent on your device and how you will run it (check it out [here](https://nodejs.org/en/download)).  
     * This guide will focus on local Linux installation via an `.xyz` binary file that was then relocated to another file and opened through running `tar -xJf [INSERT BINARY FILE]`.  
