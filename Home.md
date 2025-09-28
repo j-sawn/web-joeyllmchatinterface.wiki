@@ -1,9 +1,9 @@
-# JoeyLLM Chat Interface Guide
+# 🦘 JoeyLLM Chat Interface Guide
 This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 
 ---
 
-## Contents
+## Contents 🌿
 
 **`BASICS`**
 
@@ -17,7 +17,7 @@ This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 
 ---
 
-## Purpose
+## Purpose 🌿
 This will document any findings that are specifically related to the components of the original repository.
 
 **`WHY?`**
@@ -28,5 +28,5 @@ Most applications use Javascript (ex. the Civil Aviation demo uses Javascript, t
 
 This, along with more specific tools such as Tailwind CSS, can cause confusion between community members and potential clients, especially those who are familiar with different types of Next.JS applications.
 
-## Who Can Contribute?
+## Who Can Contribute? 🌿
 Any community member is free to contribute.  That being said, **please do!**
