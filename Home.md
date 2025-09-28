@@ -1,8 +1,6 @@
 # 🦘 JoeyLLM Chat Interface Guide
 This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 
----
-
 ## Contents 🌿
 
 **`BASICS`**
@@ -14,8 +12,6 @@ This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 **`SPECIFIC TOOLS`**
 
 * [Tailwind CSS Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/Tailwind-CSS)
-
----
 
 ## Purpose 🌿
 This will document any findings that are specifically related to the components of the original repository.
