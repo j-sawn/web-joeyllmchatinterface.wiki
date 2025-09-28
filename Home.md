@@ -8,7 +8,7 @@ This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 **`BASICS`**
 
 * [Installation](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Installation)
-* [Set-Up](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Set-Up)
+* [Set-Up](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Set%E2%80%90Up)
 * [Making Pages](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Making-Pages)
 
 **`SPECIFIC TOOLS`**
