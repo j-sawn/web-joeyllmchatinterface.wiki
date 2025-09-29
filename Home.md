@@ -11,7 +11,7 @@ This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 
 **`NEXT.JS TOOLS`**
 
-* [Tailwind CSS Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/Tailwind-CSS)
+* [Tailwind CSS Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/GUIDE-%E2%80%90-Tailwind-CSS)
 
 **`JOEYLLM FUNCTIONALITIES`**
 * [Agents Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/GUIDE-%E2%80%90-Agents)
