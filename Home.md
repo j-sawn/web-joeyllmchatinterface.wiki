@@ -14,8 +14,8 @@ This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 * [Tailwind CSS Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/Tailwind-CSS)
 
 **`JOEYLLM FUNCTIONALITIES`**
-* [RAG Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/RAG-Guide)
-* [Agents Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/Agents-Guide)
+* [Agents Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/GUIDE-%E2%80%90-Agents)
+* [RAG Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/GUIDE-%E2%80%90-RAG)
 
 ## Purpose 🌿
 This will document any findings that are specifically related to the components of the original repository.
