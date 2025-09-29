@@ -9,9 +9,13 @@ This is a makeshift guide for the `web-joeyllmchatinterface` repository.
 * [Set-Up](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Set%E2%80%90Up)
 * [Making Pages](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Making-Pages)
 
-**`SPECIFIC TOOLS`**
+**`NEXT.JS TOOLS`**
 
 * [Tailwind CSS Guide](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/Tailwind-CSS)
+
+**`JOEYLLM FUNCTIONALITIES`**
+* [RAG Guide]()
+* [Agents Guide]()
 
 ## Purpose 🌿
 This will document any findings that are specifically related to the components of the original repository.
